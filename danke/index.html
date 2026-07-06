@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Danke</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Karla:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #26332f;
+    color: #e9f2f0;
+    font-family: 'Karla', -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+  }
+  .card {
+    max-width: 620px;
+    text-align: center;
+  }
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #a9d8d1;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+  }
+  .rule {
+    width: 48px;
+    height: 1px;
+    background: #7fc9c0;
+    margin: 24px auto;
+  }
+  p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #d7e6e2;
+    margin-bottom: 20px;
+  }
+  .cta {
+    display: inline-block;
+    margin: 12px 0 28px;
+    padding: 14px 32px;
+    background: #7fc9c0;
+    color: #16211f;
+    text-decoration: none;
+    font-family: 'Karla', sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    border-radius: 4px;
+  }
+  .note {
+    font-size: 13px;
+    color: #9fb5b0;
+    font-style: italic;
+  }
+  .legal {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #38443f;
+    font-size: 12px;
+    color: #7f9490;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="eyebrow">Weisheit &middot; Workbook</div>
+    <h1 id="greeting">Danke.</h1>
+    <div class="rule"></div>
+    <p>Dein Kauf ist angekommen. Die Druckversion als PDF hast du per E-Mail von CopeCart erhalten.</p>
+    <p>Wenn du lieber digital am Bildschirm arbeitest &mdash; mit automatischer Speicherung deiner Antworten &mdash; nutze deinen persönlichen Zugang:</p>
+    <a class="cta" href="https://tomschoenknecht.github.io/weisheit-workbook/wb-bf44b52baf6d/">Zur interaktiven Version</a>
+    <p class="note">Dieser Zugang ist für deinen persönlichen Gebrauch bestimmt. Bitte nicht öffentlich teilen.</p>
+    <div class="legal">Die Abbuchung erfolgt durch CopeCart.</div>
+  </div>
+  <script>
+    var params = new URLSearchParams(window.location.search);
+    var firstName = params.get('first_name');
+    if (firstName) {
+      document.getElementById('greeting').textContent = 'Danke, ' + firstName + '.';
+    }
+  </script>
+</body>
+</html>
