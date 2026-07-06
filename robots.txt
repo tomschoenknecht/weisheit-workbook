@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /wb-bf44b52baf6d/
